@@ -1,0 +1,43 @@
+{
+  "Index": {
+    "title": "Ali Beauty Supply Center",
+    "description": "20 Years of Quality Guarantee · Professional Beauty Supply Wholesaler",
+    "slogan": "Quality Products · Rich Variety · 20 Years of Experience",
+    "browseProducts": "Browse Products",
+    "about": {
+      "title": "About Us",
+      "subtitle": "20 Years of Professional Quality, Trustworthy",
+      "description": "For 20 years, Ali Beauty Supply Center has been dedicated to providing quality products and services to the beauty industry. As a professional beauty supply wholesaler, we not only offer a complete range of products but also focus on product quality and service excellence.",
+      "imageplaceholder": "Store photo display area"
+    },
+    "features": {
+      "products": {
+        "title": "Rich Variety",
+        "description": "One-stop shop for all beauty supplies"
+      },
+      "price": {
+        "title": "Great Prices",
+        "description": "Quality products at wholesale prices"
+      },
+      "quality": {
+        "title": "Quality Guarantee",
+        "description": "20 years of trusted service"
+      },
+      "service": {
+        "title": "Professional Service",
+        "description": "One-on-one professional team service"
+      }
+    },
+    "contact": {
+      "title": "Contact Us",
+      "phone": "04797525752",
+      "address": "50 meters south of Jinye Plaza, Qianjin Road, Erenhot"
+    },
+    "storeGallery": "Store Gallery"
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  }
+}

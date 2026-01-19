@@ -1,0 +1,43 @@
+{
+  "Index": {
+    "title": "阿厉美容美发用品中心",
+    "description": "二十年品质保证 · 专业美业批发供应商",
+    "slogan": "物美价廉 · 产品丰富 · 20年老店",
+    "browseProducts": "浏览产品",
+    "about": {
+      "title": "关于我们",
+      "subtitle": "二十年专业品质，值得信赖",
+      "description": "阿厉美容美发用品中心成立20年来，始终致力于为美业提供优质的产品和服务。作为专业的美容美发用品批发商，我们不仅提供种类齐全的产品，更注重产品品质与服务质量。",
+      "imageplaceholder": "店铺照片展示位置"
+    },
+    "features": {
+      "products": {
+        "title": "产品丰富",
+        "description": "全品类美业用品一站式采购"
+      },
+      "price": {
+        "title": "价格优惠",
+        "description": "物美价廉，批发价格实惠"
+      },
+      "quality": {
+        "title": "品质保证",
+        "description": "20年老店品质保证"
+      },
+      "service": {
+        "title": "专业服务",
+        "description": "专业团队一对一服务"
+      }
+    },
+    "contact": {
+      "title": "联系我们",
+      "phone": "04797525752",
+      "address": "二连浩特前进路金叶广场往南50米"
+    },
+    "storeGallery": "店铺图片展示"
+  },
+  "Navigation": {
+    "home": "首页",
+    "about": "关于",
+    "contact": "联系我们"
+  }
+}
